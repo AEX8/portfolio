@@ -22,8 +22,8 @@ export const MILESTONES: Milestone[] = [
   {
     title: 'Bachelor of Computer Science',
     org: 'RMIT University',
-    period: 'Mar 2024 to Nov 2026',
-    details: ['Major: Advanced Computer Science'],
+    period: 'Mar 2024 to Dec 2026',
+    details: ['Graduated with Distinction', 'Major: Advanced Computer Science'],
     main: true,
     logo: 'rmit',
   },
